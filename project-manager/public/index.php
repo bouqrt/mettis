@@ -1,8 +1,7 @@
 <?php
 
-require_once "../config/Database.php";
+require_once __DIR__ . '/../config/database.php';
 
-$database = new Database();
-$db = $database->connect();
+$db = Database::connect();
 
 echo "Connected successfully!";
